@@ -1,0 +1,31 @@
+# Configuration (company-specific paths)
+config.json
+scripts/config.json
+
+# Credentials (encrypted but still sensitive)
+Credentials/
+scripts/Credentials/
+*.cred
+
+# Output files
+*.pdf
+*.json
+*ErrorLog*.txt
+*ValidationReport*.txt
+*PermanentFailures*.txt
+*RetryState*.json
+Master*List.txt
+
+# Don't ignore examples
+!examples/*.json
+
+# IDE
+.vscode/
+.vs/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Old scripts (keep for reference)
+!oldscript.ps1

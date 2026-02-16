@@ -1,0 +1,39 @@
+{
+  "CompanyName": "Your Company Name",
+  "ChromeRiverAPI": {
+    "BaseUrl": "https://service.chromeriver.com/v1/invoice-api",
+    "DaysBack": 30,
+    "MaxParallelDownloads": 5
+  },
+  "OutputSettings": {
+    "OutputFolder": "C:\\InvoiceReports\\ChromeRiver",
+    "MasterListFile": "MasterInvoiceList.txt",
+    "InvoiceListFile": "InvoiceList.json",
+    "ErrorLogPrefix": "ErrorLog"
+  },
+  "APIParameters": {
+    "GetImage": true,
+    "GetPDFReport": true,
+    "ImageFirst": false
+  },
+  "ValidationSettings": {
+    "MaxRetryAttempts": 3,
+    "RetryStateFile": "PDFRetryState.json",
+    "ValidationReportFile": "ValidationReport.txt",
+    "PermanentFailuresFile": "PermanentFailures.txt"
+  },
+  "Comments": {
+    "CompanyName": "Used for identification in logs",
+    "BaseUrl": "Chrome River Invoice API base URL (v1)",
+    "DaysBack": "Number of days to look back for invoices (default: 30)",
+    "MaxParallelDownloads": "Number of concurrent downloads (5-10 recommended)",
+    "OutputFolder": "Where to save downloaded PDF files (use double backslashes)",
+    "InvoiceListFile": "Stored as JSON (response from PUT /invoices)",
+    "GetImage": "Include invoice image in PDF",
+    "GetPDFReport": "Include PDF report",
+    "ImageFirst": "Order: true=image first, false=report first",
+    "MaxRetryAttempts": "Maximum retry attempts for corrupt PDFs (default: 3)",
+    "Credentials": "API credentials stored in scripts/Credentials/ChromeRiver.cred",
+    "API_Documentation": "https://petstore.swagger.io/?url=https://service.chromeriver.com/invoice-api-docs#/invoice-api-external-controller/getInvoicesUsingPUT"
+  }
+}
